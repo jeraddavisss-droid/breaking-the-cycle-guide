@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breaking the Pursuit-Withdrawal Cycle: A Guide to Rebuilding Intimacy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+  :root {
+    --red: #C41E3A;
+    --red-dark: #9B1B30;
+    --red-light: #E8394D;
+    --black: #1A1A1A;
+    --dark-grey: #333333;
+    --mid-grey: #666666;
+    --light-grey: #F5F5F5;
+    --white: #FFFFFF;
+    --border: #E0E0E0;
+    --accent-warm: #D4534B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', Calibri, sans-serif;
+    font-size: 11pt;
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.7;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 50px;
+  }
+
+  /* Title Block */
+  .title-block {
+    padding: 40px 0 30px 0;
+    border-bottom: 3px solid var(--red);
+    margin-bottom: 40px;
+  }
+
+  .title-block h1 {
+    font-size: 24pt;
+    font-weight: 800;
+    color: var(--black);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .title-block .subtitle {
+    font-size: 13pt;
+    color: var(--mid-grey);
+    font-weight: 400;
+  }
+
+  .title-block .meta {
+    margin-top: 12px;
+    font-size: 9pt;
+    color: var(--mid-grey);
+  }
+
+  /* Table of Contents */
+  .toc {
+    background: var(--light-grey);
+    padding: 30px 35px;
+    margin-bottom: 40px;
+    border-left: 4px solid var(--red);
+  }
+
+  .toc h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    color: var(--black);
+    text-decoration: underline;
+    margin-bottom: 15px;
+  }
+
+  .toc ol {
+    padding-left: 20px;
+  }
+
+  .toc li {
+    margin-bottom: 6px;
+  }
+
+  .toc a {
+    color: var(--dark-grey);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .toc a:hover {
+    color: var(--red);
+    text-decoration: underline;
+  }
+
+  /* Section Headers */
+  h2.section-header {
+    font-size: 14pt;
+    font-weight: 700;
+    color: var(--black);
+    text-decoration: underline;
+    margin: 50px 0 20px 0;
+    padding-top: 20px;
+  }
+
+  h3 {
+    font-size: 12pt;
+    font-weight: 700;
+    color: var(--dark-grey);
+    margin: 25px 0 12px 0;
+  }
+
+  p {
+    margin-bottom: 14px;
+    text-align: justify;
+  }
+
+  strong { font-weight: 700; }
+
+  /* Blockquote */
+  blockquote {
+    border-left: 4px solid var(--red);
+    padding: 15px 20px;
+    margin: 20px 0;
+    background: var(--light-grey);
+    font-style: italic;
+    color: var(--dark-grey);
+  }
+
+  blockquote cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 10pt;
+    color: var(--mid-grey);
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 25px 0;
+    font-size: 10pt;
+  }
+
+  thead th {
+    background: var(--red);
+    color: var(--white);
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 10pt;
+  }
+
+  tbody td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) {
+    background: var(--light-grey);
+  }
+
+  /* Infographic Containers */
+  .infographic {
+    background: var(--light-grey);
+    border: 1px solid var(--border);
+    padding: 30px;
+    margin: 30px 0;
+    page-break-inside: avoid;
+  }
+
+  .infographic-title {
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--red);
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* Feedback Loop Diagram */
+  .loop-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .loop-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .loop-box {
+    background: var(--white);
+    border: 2px solid var(--red);
+    border-radius: 8px;
+    padding: 15px 20px;
+    text-align: center;
+    width: 320px;
+    font-weight: 600;
+    font-size: 10pt;
+    position: relative;
+  }
+
+  .loop-box.his {
+    border-color: var(--dark-grey);
+    background: #F8F8F8;
+  }
+
+  .loop-box.hers {
+    border-color: var(--red);
+    background: #FFF5F5;
+  }
+
+  .loop-box .label {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--mid-grey);
+    margin-bottom: 5px;
+  }
+
+  .loop-arrow {
+    font-size: 24pt;
+    color: var(--red);
+    text-align: center;
+    line-height: 1;
+    padding: 5px 0;
+  }
+
+  .loop-arrow.side {
+    font-size: 20pt;
+    transform: rotate(0deg);
+  }
+
+  /* Cycle Diagram */
+  .cycle-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .cycle-ring {
+    position: relative;
+    width: 420px;
+    height: 420px;
+  }
+
+  .cycle-node {
+    position: absolute;
+    width: 160px;
+    padding: 14px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .cycle-node.n1 { top: 0; left: 50%; transform: translateX(-50%); background: #C41E3A; color: white; }
+  .cycle-node.n2 { top: 50%; right: 0; transform: translateY(-50%); background: #333; color: white; }
+  .cycle-node.n3 { bottom: 0; left: 50%; transform: translateX(-50%); background: #C41E3A; color: white; }
+  .cycle-node.n4 { top: 50%; left: 0; transform: translateY(-50%); background: #333; color: white; }
+
+  .cycle-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: var(--light-grey);
+    border: 3px solid var(--red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 700;
+    font-size: 10pt;
+    color: var(--red);
+    padding: 10px;
+  }
+
+  .cycle-arrow {
+    position: absolute;
+    font-size: 22pt;
+    color: var(--mid-grey);
+  }
+
+  .cycle-arrow.a1 { top: 60px; right: 40px; }
+  .cycle-arrow.a2 { bottom: 60px; right: 40px; }
+  .cycle-arrow.a3 { bottom: 60px; left: 40px; }
+  .cycle-arrow.a4 { top: 60px; left: 40px; }
+
+  /* Timeline */
+  .timeline {
+    position: relative;
+    padding: 20px 0;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--red);
+    transform: translateX(-50%);
+  }
+
+  .timeline-phase {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    position: relative;
+  }
+
+  .timeline-phase:nth-child(odd) .timeline-content {
+    margin-left: auto;
+    padding-left: 40px;
+    width: 48%;
+  }
+
+  .timeline-phase:nth-child(even) .timeline-content {
+    margin-right: auto;
+    padding-right: 40px;
+    text-align: right;
+    width: 48%;
+  }
+
+  .timeline-dot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: var(--red);
+    border-radius: 50%;
+    border: 3px solid var(--white);
+    box-shadow: 0 0 0 3px var(--red);
+    z-index: 2;
+  }
+
+  .timeline-content {
+    background: var(--light-grey);
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .timeline-content h4 {
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+
+  .timeline-content .week {
+    font-size: 9pt;
+    color: var(--mid-grey);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+
+  .timeline-content p {
+    font-size: 10pt;
+    text-align: left;
+    margin-bottom: 6px;
+  }
+
+  .timeline-content ul {
+    padding-left: 18px;
+    font-size: 10pt;
+  }
+
+  .timeline-content li {
+    margin-bottom: 4px;
+  }
+
+  /* Hormone Diagram */
+  .hormone-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+  }
+
+  .hormone-step {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .hormone-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18pt;
+    flex-shrink: 0;
+  }
+
+  .hormone-icon.stress { background: #C41E3A; color: white; }
+  .hormone-icon.suppress { background: #333; color: white; }
+  .hormone-icon.disconnect { background: #666; color: white; }
+  .hormone-icon.repair { background: #4A7C4F; color: white; }
+
+  .hormone-text {
+    font-size: 10pt;
+    line-height: 1.5;
+  }
+
+  .hormone-text strong {
+    color: var(--red);
+  }
+
+  .hormone-arrow-down {
+    font-size: 20pt;
+    color: var(--mid-grey);
+    text-align: center;
+    padding: 3px 0;
+    margin-left: 17px;
+  }
+
+  /* Desire Comparison */
+  .desire-compare {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .desire-card {
+    flex: 1;
+    max-width: 350px;
+    background: var(--white);
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid var(--border);
+  }
+
+  .desire-card.spontaneous {
+    border-color: var(--dark-grey);
+  }
+
+  .desire-card.responsive {
+    border-color: var(--red);
+  }
+
+  .desire-card .icon {
+    font-size: 36pt;
+    margin-bottom: 10px;
+  }
+
+  .desire-card h4 {
+    font-size: 12pt;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .desire-card .metaphor {
+    font-size: 10pt;
+    font-weight: 600;
+    color: var(--red);
+    margin-bottom: 10px;
+  }
+
+  .desire-card p {
+    font-size: 10pt;
+    text-align: center;
+  }
+
+  /* Dual Control */
+  .dual-control {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .pedal-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .pedal-card.brake {
+    background: #FFF0F0;
+    border: 2px solid var(--red);
+  }
+
+  .pedal-card.gas {
+    background: #F0FFF0;
+    border: 2px solid #4A7C4F;
+  }
+
+  .pedal-card .icon {
+    font-size: 30pt;
+    margin-bottom: 8px;
+  }
+
+  .pedal-card h4 {
+    font-size: 11pt;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .pedal-card ul {
+    text-align: left;
+    padding-left: 20px;
+    font-size: 10pt;
+  }
+
+  .pedal-card li {
+    margin-bottom: 5px;
+  }
+
+  .pedal-note {
+    text-align: center;
+    font-size: 10pt;
+    font-weight: 600;
+    color: var(--red);
+    margin-top: 15px;
+  }
+
+  /* A.R.E. Framework */
+  .are-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .are-item {
+    flex: 1;
+    max-width: 250px;
+    background: var(--white);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    border-top: 4px solid var(--red);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .are-item .letter {
+    font-size: 28pt;
+    font-weight: 800;
+    color: var(--red);
+    margin-bottom: 5px;
+  }
+
+  .are-item h4 {
+    font-size: 11pt;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .are-item p {
+    font-size: 9.5pt;
+    text-align: center;
+  }
+
+  /* Gottman Stats */
+  .stat-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+  }
+
+  .stat-card {
+    flex: 1;
+    max-width: 200px;
+    text-align: center;
+    padding: 20px;
+    background: var(--white);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .stat-card .number {
+    font-size: 28pt;
+    font-weight: 800;
+    color: var(--red);
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+
+  .stat-card .label {
+    font-size: 9pt;
+    color: var(--mid-grey);
+    font-weight: 500;
+  }
+
+  /* References */
+  .references {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid var(--border);
+  }
+
+  .references h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    color: var(--black);
+    text-decoration: underline;
+    margin-bottom: 15px;
+  }
+
+  .ref-list {
+    font-size: 9.5pt;
+    color: var(--dark-grey);
+    line-height: 1.8;
+  }
+
+  .ref-list p {
+    text-align: left;
+    margin-bottom: 6px;
+    padding-left: 30px;
+    text-indent: -30px;
+  }
+
+  /* Discussion Prompts */
+  .prompt-box {
+    background: #FFF8F8;
+    border: 2px solid var(--red);
+    border-radius: 8px;
+    padding: 25px 30px;
+    margin: 25px 0;
+  }
+
+  .prompt-box h4 {
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 12px;
+  }
+
+  .prompt-box ol {
+    padding-left: 20px;
+    font-size: 10.5pt;
+  }
+
+  .prompt-box li {
+    margin-bottom: 8px;
+  }
+
+  /* Key Insight */
+  .key-insight {
+    background: var(--black);
+    color: var(--white);
+    padding: 20px 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+    font-size: 11pt;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .key-insight strong {
+    color: var(--red-light);
+  }
+
+  /* Activity Cards */
+  .activity-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--red);
+    padding: 25px 30px;
+    margin: 25px 0;
+    page-break-inside: avoid;
+  }
+
+  .activity-card h4 {
+    font-size: 12pt;
+    font-weight: 700;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+
+  .activity-card .source {
+    font-size: 9pt;
+    color: var(--mid-grey);
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  .activity-card .step-label {
+    font-size: 10pt;
+    font-weight: 700;
+    color: var(--dark-grey);
+    margin: 12px 0 4px 0;
+  }
+
+  .activity-card p {
+    font-size: 10.5pt;
+    margin-bottom: 8px;
+  }
+
+  .activity-card .goal-box {
+    background: var(--light-grey);
+    padding: 10px 15px;
+    margin-top: 12px;
+    font-size: 10pt;
+    font-weight: 500;
+  }
+
+  .activity-card .goal-box strong {
+    color: var(--red);
+  }
+
+  /* Phase Header */
+  .phase-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 40px 0 20px 0;
+    padding: 15px 20px;
+    background: var(--black);
+    color: var(--white);
+    page-break-inside: avoid;
+  }
+
+  .phase-header .phase-num {
+    font-size: 28pt;
+    font-weight: 800;
+    color: var(--red-light);
+    line-height: 1;
+  }
+
+  .phase-header .phase-info h3 {
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--white);
+    margin: 0;
+  }
+
+  .phase-header .phase-info .weeks {
+    font-size: 9pt;
+    color: #AAAAAA;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* Daily Rituals Grid */
+  .rituals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+  }
+
+  .ritual-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 18px;
+    text-align: center;
+    border-radius: 6px;
+  }
+
+  .ritual-item .ritual-time {
+    font-size: 9pt;
+    font-weight: 700;
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+
+  .ritual-item .ritual-name {
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 6px;
+  }
+
+  .ritual-item p {
+    font-size: 9pt;
+    text-align: center;
+    color: var(--mid-grey);
+  }
+
+  /* Sensate Focus Steps */
+  .sf-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+  }
+
+  .sf-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    width: 100%;
+    max-width: 650px;
+  }
+
+  .sf-num {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14pt;
+    font-weight: 800;
+    flex-shrink: 0;
+    color: var(--white);
+  }
+
+  .sf-num.s1 { background: #999; }
+  .sf-num.s2 { background: #777; }
+  .sf-num.s3 { background: #555; }
+  .sf-num.s4 { background: #333; }
+  .sf-num.s5 { background: var(--red); }
+
+  .sf-text {
+    font-size: 10pt;
+    line-height: 1.5;
+    padding-top: 8px;
+  }
+
+  .sf-text strong {
+    color: var(--dark-grey);
+  }
+
+  .sf-arrow {
+    font-size: 18pt;
+    color: var(--mid-grey);
+    text-align: center;
+    padding: 2px 0;
+    margin-left: 10px;
+  }
+
+  /* Adventure Ideas Grid */
+  .adventure-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+  }
+
+  .adventure-item {
+    background: var(--light-grey);
+    border: 1px solid var(--border);
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 10pt;
+    font-weight: 600;
+  }
+
+  .adventure-item .adv-icon {
+    font-size: 22pt;
+    margin-bottom: 6px;
+  }
+
+  /* Gottman 8 Dates */
+  .dates-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+  }
+
+  .date-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--red);
+    padding: 15px;
+    text-align: center;
+    border-radius: 0 0 6px 6px;
+  }
+
+  .date-item .date-num {
+    font-size: 18pt;
+    font-weight: 800;
+    color: var(--red);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .date-item .date-topic {
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: var(--dark-grey);
+  }
+
+  /* Print Styles */
+  @media print {
+    .page { padding: 20px 30px; }
+    .infographic { page-break-inside: avoid; }
+    h2.section-header { page-break-before: always; }
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .page { padding: 20px; }
+    .desire-compare, .dual-control, .are-grid, .stat-row { flex-direction: column; align-items: center; }
+    .desire-card, .pedal-card, .are-item, .stat-card { max-width: 100%; }
+    .loop-row { flex-direction: column; gap: 10px; }
+    .rituals-grid { grid-template-columns: 1fr; }
+    .adventure-grid { grid-template-columns: repeat(2, 1fr); }
+    .dates-grid { grid-template-columns: repeat(2, 1fr); }
+    .loop-box { width: 100%; }
+    .timeline::before { left: 20px; }
+    .timeline-phase:nth-child(odd) .timeline-content,
+    .timeline-phase:nth-child(even) .timeline-content {
+      width: 100%; margin-left: 50px; padding-left: 20px; padding-right: 0; text-align: left;
+    }
+    .timeline-dot { left: 20px; }
+    .cycle-ring { width: 300px; height: 300px; }
+    .cycle-node { width: 120px; padding: 10px; font-size: 8.5pt; }
+    .cycle-center { width: 100px; height: 100px; font-size: 9pt; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- TITLE BLOCK -->
+<div class="title-block">
+  <h1>Breaking the Pursuit-Withdrawal Cycle</h1>
+  <div class="subtitle">A Research-Based Guide to Rebuilding Emotional and Physical Intimacy</div>
+  <div class="meta">Prepared for Discussion | Based on Gottman Method, Emotionally Focused Therapy, Attachment Theory, and Neuroscience</div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#section1">Understanding the Cycle: Why This Happens</a></li>
+    <li><a href="#section2">The Biological Feedback Loop: What Happens in Your Body</a></li>
+    <li><a href="#section3">Desire Types: Spontaneous vs. Responsive</a></li>
+    <li><a href="#section4">The Dual Control Model: Brakes and Accelerators</a></li>
+    <li><a href="#section5">Attachment and Emotional Safety: The A.R.E. Framework</a></li>
+    <li><a href="#section6">The Gottman Research: What the Numbers Tell Us</a></li>
+    <li><a href="#section7">Three Types of Physical Intimacy</a></li>
+    <li><a href="#section8">The 90-Day Reconnection Timeline</a></li>
+    <li><a href="#section9">Practical Exercises and Activities (by Phase)</a></li>
+    <li><a href="#section10">Daily Rituals of Connection</a></li>
+    <li><a href="#section11">The Gottman 8 Dates</a></li>
+    <li><a href="#section12">Discussion Prompts for Couples</a></li>
+    <li><a href="#section13">Recommended Reading and Resources</a></li>
+    <li><a href="#references">References</a></li>
+  </ol>
+</div>
+
+<!-- SECTION 1: UNDERSTANDING THE CYCLE -->
+<h2 class="section-header" id="section1">1. Understanding the Cycle: Why This Happens</h2>
+
+<p>The pursuit-withdrawal pattern is the single most common reason couples fall out of love and stop being sexually intimate. Dr. Sue Johnson, the founder of Emotionally Focused Therapy, calls this dynamic the <strong>"protest polka"</strong> and identifies it as one of three "demon dialogues" that destroy relationships [1]. Dr. John Gottman's research on thousands of couples reveals that partners who become stuck in this pattern during the first few years of marriage have more than an <strong>80% chance of divorcing</strong> within four to five years [2].</p>
+
+<p>The pattern works like this: one partner seeks connection (often the wife, through conversation, emotional sharing, or quality time), while the other partner withdraws to protect themselves or manage stress (often the husband, through silence, distraction, or avoidance). The more one pursues, the more the other retreats. The more one retreats, the more the other pursues. Neither partner's core needs are met, and both feel increasingly frustrated, rejected, and alone.</p>
+
+<p>What makes this pattern particularly destructive is that it operates across both emotional and physical domains simultaneously. When a husband feels physically rejected, he may withdraw emotionally. When a wife feels emotionally disconnected, she may withdraw physically. This creates a self-reinforcing negative loop where each partner's protective response triggers the exact behavior they fear most from the other.</p>
+
+<div class="key-insight">
+  <strong>The real enemy is the cycle itself, not your partner.</strong> Both of you are reacting to unmet attachment needs. Recognizing this is the first step toward breaking free.
+</div>
+
+<!-- INFOGRAPHIC: THE NEGATIVE CYCLE -->
+<div class="infographic">
+  <div class="infographic-title">The Pursuit-Withdrawal Feedback Loop</div>
+  <div class="cycle-container">
+    <div class="cycle-ring">
+      <div class="cycle-node n1">She feels emotionally<br>disconnected and<br>unseen</div>
+      <div class="cycle-node n2">She withdraws<br>physically and<br>avoids intimacy</div>
+      <div class="cycle-node n3">He feels physically<br>rejected and<br>unwanted</div>
+      <div class="cycle-node n4">He withdraws<br>emotionally and<br>shuts down</div>
+      <div class="cycle-center">THE<br>NEGATIVE<br>CYCLE</div>
+      <div class="cycle-arrow a1">&#8600;</div>
+      <div class="cycle-arrow a2">&#8599;</div>
+      <div class="cycle-arrow a3">&#8598;</div>
+      <div class="cycle-arrow a4">&#8601;</div>
+    </div>
+  </div>
+</div>
+
+<p>Sex therapist Laurie Watson, author of <em>Wanting Sex Again</em>, writes that "most sexual concerns stem from an interpersonal struggle in the marriage" [3]. The tug-of-war between closeness and distance is not about one partner being "right" and the other being "wrong." It is a repetitive pattern where both partners are trapped in roles that prevent genuine connection.</p>
+
+<!-- SECTION 2: BIOLOGICAL FEEDBACK LOOP -->
+<h2 class="section-header" id="section2">2. The Biological Feedback Loop: What Happens in Your Body</h2>
+
+<p>Relationship distress is not merely a psychological event; it is a physiological one. Research from the Mentor Research Institute (2025) demonstrates that biological feedback loops involving cortisol, oxytocin, testosterone, and other hormones profoundly influence relational stability [4]. Understanding these dynamics removes blame and replaces it with biological compassion.</p>
+
+<div class="infographic">
+  <div class="infographic-title">The Hormonal Cascade of Disconnection</div>
+  <div class="hormone-flow">
+    <div class="hormone-step">
+      <div class="hormone-icon stress">1</div>
+      <div class="hormone-text"><strong>Conflict or perceived rejection triggers the stress axis.</strong> Cortisol surges in both partners. When couples engage in hostile exchanges, both partners' cortisol levels rise and synchronize, amplifying arousal even when one partner attempts calm [4].</div>
+    </div>
+    <div class="hormone-arrow-down">&#8595;</div>
+    <div class="hormone-step">
+      <div class="hormone-icon suppress">2</div>
+      <div class="hormone-text"><strong>Cortisol suppresses oxytocin.</strong> Sustained cortisol elevation suppresses the bonding hormone, serotonin, and gonadal hormones. Affectionate gestures fail to reduce distress. The relationship enters an "emotional drought" — a physiological condition, not a lack of will [4].</div>
+    </div>
+    <div class="hormone-arrow-down">&#8595;</div>
+    <div class="hormone-step">
+      <div class="hormone-icon disconnect">3</div>
+      <div class="hormone-text"><strong>Testosterone is suppressed in men; empathy declines.</strong> Prolonged stress elevates cortisol, which suppresses testosterone, producing fatigue and withdrawal. Men in this state appear emotionally disengaged, though physiologically they are <em>depleted</em>, not indifferent [4].</div>
+    </div>
+    <div class="hormone-arrow-down">&#8595;</div>
+    <div class="hormone-step">
+      <div class="hormone-icon repair">4</div>
+      <div class="hormone-text"><strong>The repair pathway:</strong> Joint breathing, nonsexual affectionate touch, laughter, and synchronized activities raise oxytocin and lower cortisol. Deliberate pauses during arguments allow cortisol to metabolize. When partners resume discussion post-calm, empathy and problem-solving improve dramatically [4].</div>
+    </div>
+  </div>
+</div>
+
+<p>The critical insight from this research is that the demand-withdraw cycle emerges from <strong>endocrine reciprocity</strong>, not merely from personality differences [4]. When one partner's nervous system signals "connect" and the other's signals "protect," dialogue collapses. The resulting frustration is not moral failure but neuroendocrine incompatibility <em>in that moment</em>. Interventions that lower cortisol, restore oxytocin, and respect cyclic variability can re-establish emotional safety more effectively than cognitive insight alone.</p>
+
+<blockquote>
+  "Reframing 'You're overreacting' as 'Your cortisol is high and oxytocin is low' reduces shame. Partners become collaborators in regulation rather than adversaries in blame."
+  <cite>— Mentor Research Institute, 2025 [4]</cite>
+</blockquote>
+
+<!-- SECTION 3: DESIRE TYPES -->
+<h2 class="section-header" id="section3">3. Desire Types: Spontaneous vs. Responsive</h2>
+
+<p>One of the most important breakthroughs in modern sex research is the distinction between two types of sexual desire. Dr. Emily Nagoski's work, along with clinical research from the Gottman Institute, reveals that many couples experience a desire discrepancy not because they genuinely want different frequencies of sexual activity, but because the <strong>way they experience desire</strong> is fundamentally different [5] [6].</p>
+
+<div class="infographic">
+  <div class="infographic-title">Two Types of Sexual Desire</div>
+  <div class="desire-compare">
+    <div class="desire-card spontaneous">
+      <div class="icon">&#9889;</div>
+      <h4>Spontaneous Desire</h4>
+      <div class="metaphor">"The Microwave"</div>
+      <p>Arises out of the blue, without any specific trigger. You spontaneously think, "I'd like to have sex." Common in the early stages of relationships and more frequently experienced by men. Quick to activate.</p>
+    </div>
+    <div class="desire-card responsive">
+      <div class="icon">&#127858;</div>
+      <h4>Responsive Desire</h4>
+      <div class="metaphor">"The Slow Cooker"</div>
+      <p>Starts from a place of neutrality. Sex is not on your mind, but the right ingredients are in place. Once sensual or sexual touching begins, desire emerges: "This is nice. Why don't we do this more often?" More common in women and in long-term relationships.</p>
+    </div>
+  </div>
+</div>
+
+<p>Dr. Jordan Rullo, a board-certified sex psychologist writing for the Gottman Institute, emphasizes that responsive desire is <strong>equally valid</strong> and does not indicate a lack of attraction or love [6]. The partner with responsive desire needs certain conditions to be in place: good energy, privacy, a strong emotional connection, and a sense of relaxation. Understanding this distinction can transform how couples approach physical intimacy, moving from a framework of "something is wrong" to "we just work differently."</p>
+
+<!-- SECTION 4: DUAL CONTROL MODEL -->
+<h2 class="section-header" id="section4">4. The Dual Control Model: Brakes and Accelerators</h2>
+
+<p>If your desire, or your partner's desire, is predominantly responsive, you need to understand what ingredients need to be in place. The Dual Control Model, developed by Erick Janssen and John Bancroft at the Kinsey Institute, posits that sexual desire is controlled by a balance of <strong>accelerators</strong> (the "gas pedal") and <strong>inhibitors</strong> (the "brake pedal") [5] [6]. The critical insight is that you must <strong>remove the brakes first</strong> before pressing the gas will have any effect.</p>
+
+<div class="infographic">
+  <div class="infographic-title">The Dual Control Model of Desire</div>
+  <div class="dual-control">
+    <div class="pedal-card brake">
+      <div class="icon">&#128721;</div>
+      <h4>Remove the Brakes First</h4>
+      <ul>
+        <li><strong>Biological:</strong> Fatigue, hormonal changes, medications, chronic pain</li>
+        <li><strong>Psychological:</strong> Stress, anxiety, depression, poor body image</li>
+        <li><strong>Relational:</strong> Lack of emotional intimacy, unresolved conflict, feeling criticized</li>
+        <li><strong>Sociocultural:</strong> Shame, limited sex education, conflicting values</li>
+      </ul>
+    </div>
+    <div class="pedal-card gas">
+      <div class="icon">&#128154;</div>
+      <h4>Then Add the Gas</h4>
+      <ul>
+        <li><strong>Emotional:</strong> Feeling seen, valued, and emotionally safe</li>
+        <li><strong>Physical:</strong> Nonsexual affection, relaxation, sensual environment</li>
+        <li><strong>Relational:</strong> Quality time, date nights, shared laughter</li>
+        <li><strong>Novelty:</strong> New experiences together, playfulness, curiosity</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pedal-note">Most couples focus on adding gas. The research says: start by removing the brakes.</div>
+</div>
+
+<p>Dr. Rullo notes that sexual desire discrepancy is what Gottman calls a <strong>"perpetual problem"</strong> — a biological difference that cannot be "solved" like loading a dishwasher, but can be understood, accepted, and actively managed [6]. The goal is not to equalize desire levels, but to build understanding of each other's experience and work together as teammates to create the right conditions for connection.</p>
+
+<!-- SECTION 5: ATTACHMENT AND A.R.E. -->
+<h2 class="section-header" id="section5">5. Attachment and Emotional Safety: The A.R.E. Framework</h2>
+
+<p>Dr. Sue Johnson's Emotionally Focused Therapy is grounded in attachment theory, originally developed by John Bowlby. The core premise is that adult romantic love is an <strong>attachment bond</strong> — an evolutionary survival mechanism, not a sign of weakness or dependency [1]. When partners feel emotionally unsafe, they experience what Johnson calls "primal panic," triggering either protest (pursuit) or shutdown (withdrawal).</p>
+
+<p>Johnson introduces the <strong>A.R.E.</strong> framework as the three questions every partner unconsciously asks [1]:</p>
+
+<div class="infographic">
+  <div class="infographic-title">The A.R.E. Framework: What Every Partner Needs</div>
+  <div class="are-grid">
+    <div class="are-item">
+      <div class="letter">A</div>
+      <h4>Accessible</h4>
+      <p>"Can I reach you? Are you available to me when I need you, even when you're busy or stressed?"</p>
+    </div>
+    <div class="are-item">
+      <div class="letter">R</div>
+      <h4>Responsive</h4>
+      <p>"Do you respond to my signals and needs? Do I matter enough to you that you'll turn toward me?"</p>
+    </div>
+    <div class="are-item">
+      <div class="letter">E</div>
+      <h4>Engaged</h4>
+      <p>"Are you emotionally present and invested? Do you value me and our connection?"</p>
+    </div>
+  </div>
+</div>
+
+<p>When the answer to these questions is "yes," a secure bond forms and partners can weather disagreements without panic. When the answer is "no" — or uncertain — every minor conflict becomes a threat to the relationship itself. Johnson emphasizes that couples do not need fancy communication tricks; they need to be <strong>truly present and attuned</strong> to each other's emotional needs [1].</p>
+
+<!-- SECTION 6: GOTTMAN RESEARCH NUMBERS -->
+<h2 class="section-header" id="section6">6. The Gottman Research: What the Numbers Tell Us</h2>
+
+<p>Dr. John Gottman's research, conducted over four decades with more than 40,000 couples, provides some of the most robust data in relationship science. Several key findings directly inform how couples can rebuild intimacy [7] [8] [9]:</p>
+
+<div class="infographic">
+  <div class="infographic-title">Key Research Statistics from the Gottman Institute</div>
+  <div class="stat-row">
+    <div class="stat-card">
+      <div class="number">86%</div>
+      <div class="label">of the time, relationship "masters" turn toward their partner's bids for connection [8]</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">33%</div>
+      <div class="label">of the time, relationship "disasters" turn toward bids — leading to eventual separation [8]</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">5:1</div>
+      <div class="label">ratio of positive to negative interactions during conflict in stable, happy marriages [7]</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">20:1</div>
+      <div class="label">ratio of positive deposits to negative withdrawals in everyday life for thriving couples [9]</div>
+    </div>
+  </div>
+</div>
+
+<p>The concept of <strong>"bids for connection"</strong> is particularly relevant. A bid is any attempt by one partner to connect — a question, a touch, a look, a comment. It can be as small as "Look at that sunset" or as significant as "I need to talk about something." How the other partner responds to that bid determines the trajectory of the relationship. Turning toward (acknowledging and engaging) builds the emotional bank account. Turning away (ignoring) or turning against (responding with hostility) depletes it [8].</p>
+
+<p>Gottman also identifies the <strong>Four Horsemen of the Apocalypse</strong> — four communication patterns that predict divorce with over 90% accuracy — along with their antidotes [7]:</p>
+
+<table>
+  <thead>
+    <tr><th>Horseman</th><th>What It Looks Like</th><th>Antidote</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Criticism</strong></td><td>"You never listen to me. You're so selfish."</td><td><strong>Gentle Startup:</strong> "I feel unheard when we don't talk. I need us to connect."</td></tr>
+    <tr><td><strong>Contempt</strong></td><td>Eye-rolling, sarcasm, mockery, name-calling</td><td><strong>Culture of Appreciation:</strong> Express respect, gratitude, and admiration daily.</td></tr>
+    <tr><td><strong>Defensiveness</strong></td><td>"That's not my fault. You're the one who..."</td><td><strong>Take Responsibility:</strong> "You're right, I could have handled that better."</td></tr>
+    <tr><td><strong>Stonewalling</strong></td><td>Shutting down, walking away, refusing to engage</td><td><strong>Self-Soothing:</strong> "I need a 20-minute break to calm down, then let's talk."</td></tr>
+  </tbody>
+</table>
+
+<p>Additionally, Gottman's research shows that couples with well-developed <strong>Love Maps</strong> — a deep understanding of each other's inner world, dreams, fears, and preferences — are <strong>60% more likely</strong> to report satisfaction in their sexual relationship [10].</p>
+
+<!-- SECTION 7: THREE TYPES OF SEX -->
+<h2 class="section-header" id="section7">7. Three Types of Physical Intimacy</h2>
+
+<p>Dr. Sue Johnson's EFT framework identifies three distinct types of sexual connection, each reflecting the underlying emotional dynamic of the relationship [1] [11]:</p>
+
+<table>
+  <thead>
+    <tr><th>Type</th><th>Description</th><th>Emotional State</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Sealed-Off Sex</strong></td>
+      <td>Focused on tension release, sensation, and performance. The emotional bond takes a backseat. Encounters may feel impersonal.</td>
+      <td>Common when partners struggle with trust or emotional vulnerability. May feel "safe" but rarely fosters deep connection.</td>
+    </tr>
+    <tr>
+      <td><strong>Solace Sex</strong></td>
+      <td>Driven by anxiety and a need for reassurance that the partner is still committed. Can feel pressured or performative.</td>
+      <td>Often appears when couples are caught in negative emotional cycles and lack consistent emotional connection outside the bedroom.</td>
+    </tr>
+    <tr>
+      <td><strong>Synchrony Sex</strong></td>
+      <td>Partners feel safe enough to be truly open, responsive, playful, and exploratory. Both are attuned to their own bodies and their partner's.</td>
+      <td>The most fulfilling type. Emotional openness, tender touch, and erotic exploration converge, leading to deep satisfaction and connection.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="key-insight">
+  <strong>Emotional safety shapes physical synchrony, and physical synchrony shapes emotional safety.</strong> Good sex starts outside the bedroom, with daily moments of tender touch and genuine expressions of closeness [11].
+</div>
+
+<p>Johnson's research demonstrates that when partners feel secure and loved, physical affection flows more naturally and passionately. When sexual intimacy is warm and attentive, it reinforces the emotional bond. This creates a <strong>positive feedback loop</strong> — the opposite of the destructive cycle described earlier [1].</p>
+
+<!-- SECTION 8: 90-DAY TIMELINE -->
+<h2 class="section-header" id="section8">8. The 90-Day Reconnection Timeline</h2>
+
+<p>Rebuilding intimacy is a process, not an event. The following timeline provides a structured, phased approach based on the research and frameworks discussed throughout this guide. Each phase builds on the previous one. Move at the pace that feels right for both of you.</p>
+
+<div class="infographic">
+  <div class="infographic-title">90-Day Reconnection Roadmap</div>
+  <div class="timeline">
+
+    <!-- Phase 1 -->
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="week">Weeks 1-2</div>
+        <h4>Phase 1: Name the Cycle</h4>
+        <p>The goal is awareness, not solutions. Both partners acknowledge the pursuit-withdrawal pattern without assigning blame.</p>
+        <ul>
+          <li>Read this guide together or separately, then discuss</li>
+          <li>Give your negative cycle a name (e.g., "the spiral")</li>
+          <li>Practice saying: "We're doing the thing again" instead of blaming</li>
+          <li>Learn about each other's attachment needs (A.R.E.)</li>
+          <li>Agree on a "pause signal" for when conflict escalates</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Phase 2 -->
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="week">Weeks 3-4</div>
+        <h4>Phase 2: Remove the Brakes</h4>
+        <p>Focus on reducing the inhibitors that suppress desire and connection. Address the practical and emotional barriers.</p>
+        <ul>
+          <li>Identify each partner's top 3 "brakes" (stress, fatigue, unresolved conflict)</li>
+          <li>Eliminate or reduce at least one brake per partner</li>
+          <li>Establish a daily 15-minute check-in conversation</li>
+          <li>Replace the Four Horsemen with their antidotes</li>
+          <li>Practice 20-minute breaks during heated discussions to let cortisol metabolize</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Phase 3 -->
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="week">Weeks 5-6</div>
+        <h4>Phase 3: Build the Emotional Bank Account</h4>
+        <p>Actively deposit positive interactions. The goal is to create emotional safety that makes vulnerability possible.</p>
+        <ul>
+          <li>Turn toward bids for connection consistently (aim for 86%+)</li>
+          <li>Express genuine appreciation daily (specific, not generic)</li>
+          <li>Build Love Maps: ask open-ended questions about dreams, fears, desires</li>
+          <li>Establish weekly date nights (no phones, no logistics talk)</li>
+          <li>Practice the 6-second kiss as a daily ritual of affection</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Phase 4 -->
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="week">Weeks 7-8</div>
+        <h4>Phase 4: Restore Physical Connection</h4>
+        <p>Reintroduce physical intimacy gradually, starting with nonsexual touch and building toward deeper connection.</p>
+        <ul>
+          <li>Increase nonsexual affection: hand-holding, hugs, back rubs</li>
+          <li>Discuss spontaneous vs. responsive desire openly</li>
+          <li>Share what "ingredients" each partner needs for responsive desire</li>
+          <li>Explore the Gottman "Dreams Within Conflict" exercise together</li>
+          <li>Focus on creating conditions for Synchrony Sex, not just frequency</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Phase 5 -->
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="week">Weeks 9-12</div>
+        <h4>Phase 5: Consolidate and Sustain</h4>
+        <p>Make the new patterns permanent. Create rituals and systems that protect the relationship long-term.</p>
+        <ul>
+          <li>Establish ongoing rituals of connection (daily, weekly, annual)</li>
+          <li>Schedule regular "state of the union" conversations</li>
+          <li>Celebrate progress — acknowledge what has changed</li>
+          <li>Consider couples therapy (EFT or Gottman Method) for deeper work</li>
+          <li>Read <em>Hold Me Tight</em> or <em>Seven Principles</em> together</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SECTION 9: PRACTICAL EXERCISES AND ACTIVITIES -->
+<h2 class="section-header" id="section9">9. Practical Exercises and Activities (by Phase)</h2>
+
+<p>Insight without action changes nothing. The following exercises are drawn from clinical research and organized by the 90-day timeline phases above. Each activity includes a clear setup, step-by-step instructions, and the intended outcome. These are not suggestions — they are structured interventions used by therapists worldwide.</p>
+
+<!-- Phase 1 Activities -->
+<div class="phase-header">
+  <div class="phase-num">1</div>
+  <div class="phase-info">
+    <h3>Naming the Cycle and Establishing Safety</h3>
+    <div class="weeks">Weeks 1-2</div>
+  </div>
+</div>
+
+<div class="activity-card">
+  <h4>The 4-7-8 Co-Regulation Breathing Exercise</h4>
+  <div class="source">Source: Polyvagal Theory / Somatic Therapy</div>
+  <p>When conflicts escalate, the physiological stress response (cortisol and adrenaline) overrides the ability to connect. This somatic exercise helps couples co-regulate their nervous systems and signal safety to one another before attempting difficult conversations.</p>
+  <div class="step-label">Setup:</div>
+  <p>Sit facing each other, close enough that your knees touch. One partner places their right hand on the other's heart, and the left hand over their partner's hand on their own heart.</p>
+  <div class="step-label">Practice:</div>
+  <p>Maintain soft eye contact. Inhale deeply together for a count of 4. Hold the breath for a count of 7. Exhale slowly and audibly for a count of 8. Repeat this cycle four times (approximately 2 minutes).</p>
+  <div class="goal-box"><strong>Why it works:</strong> This specific breathing pattern stimulates the vagus nerve, rapidly lowering heart rates and de-escalating the fight-or-flight response. The physical touch and eye contact simultaneously trigger oxytocin release, creating a physiological foundation of safety [4] [13].</div>
+</div>
+
+<div class="activity-card">
+  <h4>The Stress-Reducing Conversation</h4>
+  <div class="source">Source: Gottman Method</div>
+  <p>This daily 20-minute ritual builds emotional connection by discussing external stressors — not relationship issues. It prevents the slow build-up of resentment and distance that feeds the pursuit-withdrawal cycle.</p>
+  <div class="step-label">The Rules:</div>
+  <p>Spend 10 minutes each discussing a stressor from <em>outside</em> the relationship (work, extended family, daily logistics, health). The listener's only job is to offer empathy and understanding.</p>
+  <div class="step-label">What the Listener Must NOT Do:</div>
+  <p>Do not offer advice. Do not play devil's advocate. Do not minimize the problem. Do not try to fix it. Use phrases like: "That makes total sense why you're upset," or "I'd be frustrated by that too."</p>
+  <div class="goal-box"><strong>The motto:</strong> "Understanding must precede advice." This exercise demonstrates "we are a team against the world" — the foundation of emotional safety [7] [10].</div>
+</div>
+
+<div class="activity-card">
+  <h4>The 3-Minute Eye Gazing Exercise</h4>
+  <div class="source">Source: Attachment Research / Somatic Therapy</div>
+  <p>Sustained eye contact creates what neuroscientists call a "neural duet" — synchronized brain activity between two people that releases oxytocin and activates the social engagement centers of the brain.</p>
+  <div class="step-label">Practice:</div>
+  <p>Sit facing each other in a quiet space. Set a timer for 3 minutes. Maintain soft, relaxed eye contact without speaking. If it feels awkward, that is normal — the discomfort is the vulnerability doing its work. Breathe naturally. After the timer, share one word that describes what you felt.</p>
+  <div class="goal-box"><strong>Why it works:</strong> Eye gazing bypasses the verbal defenses that often derail couple conversations. It activates the parasympathetic nervous system and releases vasopressin, which reduces physiological stress [16].</div>
+</div>
+
+<!-- Phase 2 Activities -->
+<div class="phase-header">
+  <div class="phase-num">2</div>
+  <div class="phase-info">
+    <h3>Removing the Brakes</h3>
+    <div class="weeks">Weeks 3-4</div>
+  </div>
+</div>
+
+<div class="activity-card">
+  <h4>The "Dreams Within Conflict" Exercise</h4>
+  <div class="source">Source: Gottman Method</div>
+  <p>When couples are gridlocked on an issue (such as mismatched desire), it is often because hidden dreams or core values are not being respected. This exercise shifts the focus from solving the problem to understanding the meaning behind it.</p>
+  <div class="step-label">Setup:</div>
+  <p>Choose a persistent issue where you feel stuck. One partner acts as the "Speaker" and the other as the "Dream Catcher" (Listener).</p>
+  <div class="step-label">Dream Catcher Questions:</div>
+  <p>"What do you believe about this issue?" "Is there a story or history behind this for you?" "What would your ideal outcome look like?" "What is your underlying fear or disaster scenario here?"</p>
+  <div class="step-label">The Rule:</div>
+  <p>The Dream Catcher must suspend judgment entirely and simply validate the speaker's dream. No rebuttals. No corrections. Just: "I understand why this matters to you."</p>
+  <div class="goal-box"><strong>Why it works:</strong> When partners feel their core values are understood and respected, the "brakes" of defensiveness and resentment begin to release. Gottman's research shows that 69% of relationship conflicts are perpetual — they cannot be solved, only managed through mutual understanding [7].</div>
+</div>
+
+<div class="activity-card">
+  <h4>The Daily Appreciation Practice</h4>
+  <div class="source">Source: Gottman Fondness and Admiration System</div>
+  <p>Contempt and criticism are the heaviest brakes on intimacy. Contempt is the single greatest predictor of divorce. This exercise actively builds the "Fondness and Admiration System," which Gottman identifies as the antidote to contempt.</p>
+  <div class="step-label">Practice:</div>
+  <p>Every day, each partner must identify and verbally share three specific things they appreciate about the other. This can be done at dinner, before bed, or via text during the day.</p>
+  <div class="step-label">The Rule:</div>
+  <p>Appreciations must be <strong>specific</strong> and tied to a <strong>positive character trait</strong>. Example: "I really appreciated how patient you were with the kids this morning when we were running late — it shows how much you care about keeping things calm." Not: "Thanks for helping this morning."</p>
+  <div class="goal-box"><strong>Why it works:</strong> This practice rewires the brain's attentional bias. Instead of scanning for what your partner does wrong (which feeds contempt), you train yourself to notice what they do right (which feeds admiration) [7] [10].</div>
+</div>
+
+<!-- Phase 3 Activities -->
+<div class="phase-header">
+  <div class="phase-num">3</div>
+  <div class="phase-info">
+    <h3>Building the Emotional Bank Account</h3>
+    <div class="weeks">Weeks 5-6</div>
+  </div>
+</div>
+
+<div class="activity-card">
+  <h4>Arthur Aron's 36 Questions for Closeness</h4>
+  <div class="source">Source: Dr. Arthur Aron, Stony Brook University (1997)</div>
+  <p>This structured conversation exercise is proven to accelerate intimacy by fostering mutual vulnerability. Originally designed to create closeness between strangers, it is equally powerful for long-term partners who have stopped asking each other meaningful questions.</p>
+  <div class="step-label">Setup:</div>
+  <p>Set aside 45 uninterrupted minutes. No phones. The exercise consists of three sets of 12 increasingly personal questions.</p>
+  <div class="step-label">Sample Questions:</div>
+  <p>Set 1: "Given the choice of anyone in the world, whom would you want as a dinner guest?" Set 2: "If you could change anything about the way you were raised, what would it be?" Set 3: "When did you last cry in front of another person? By yourself?"</p>
+  <div class="step-label">The Climax:</div>
+  <p>After all 36 questions, sit in silence and maintain eye contact for four uninterrupted minutes. This prolonged gazing creates a powerful neurochemical bonding experience.</p>
+  <div class="goal-box"><strong>Why it works:</strong> The progressive vulnerability creates reciprocal self-disclosure — the single strongest predictor of relationship closeness. The full list is freely available at the Greater Good Science Center, UC Berkeley [17].</div>
+</div>
+
+<div class="activity-card">
+  <h4>The Weekly "State of the Union" Meeting</h4>
+  <div class="source">Source: Gottman Method</div>
+  <p>A structured, one-hour weekly meeting to review the relationship. This prevents small issues from becoming major conflicts and creates a predictable space for connection.</p>
+  <div class="step-label">Step 1 — Appreciations:</div>
+  <p>Begin by sharing five specific things you appreciated about your partner that week. Be detailed. Name the character trait.</p>
+  <div class="step-label">Step 2 — What Went Right:</div>
+  <p>Discuss what worked well in the relationship over the past seven days. Acknowledge effort, not just outcomes.</p>
+  <div class="step-label">Step 3 — Process an Issue:</div>
+  <p>Choose one issue to discuss using the <strong>ATTUNE</strong> framework: <strong>A</strong>wareness, <strong>T</strong>olerance, <strong>T</strong>urning Toward, <strong>U</strong>nderstanding, <strong>N</strong>on-defensive listening, <strong>E</strong>mpathy. The Speaker uses: "I feel [emotion] about [situation]. I need [positive action]."</p>
+  <div class="step-label">Step 4 — Building Forward:</div>
+  <p>Conclude by asking: "What is one thing I can do this coming week to make you feel more loved and connected?"</p>
+  <div class="goal-box"><strong>Why it works:</strong> Couples who check in weekly feel heard, understood, and appreciated. Issues are addressed before they metastasize into resentment. The structure prevents the conversation from devolving into blame [18].</div>
+</div>
+
+<!-- Phase 4 Activities -->
+<div class="phase-header">
+  <div class="phase-num">4</div>
+  <div class="phase-info">
+    <h3>Restoring Physical Connection</h3>
+    <div class="weeks">Weeks 7-8</div>
+  </div>
+</div>
+
+<div class="activity-card">
+  <h4>The Six-Second Kiss Ritual</h4>
+  <div class="source">Source: Gottman Method</div>
+  <p>A daily ritual of connection that physically demonstrates priority and affection during the transitions of the day.</p>
+  <div class="step-label">Practice:</div>
+  <p>Share a kiss that lasts for a full six seconds every time you part ways in the morning and when you reunite at the end of the day. Six seconds. Not a peck. Count it.</p>
+  <div class="goal-box"><strong>Why it works:</strong> A quick peck is a habit; a six-second kiss requires mindfulness and presence. It is long enough to trigger the release of oxytocin and lower cortisol levels, creating a clear physiological signal of safety and romance. Gottman calls it "a kiss with potential" [7] [10].</div>
+</div>
+
+<div class="activity-card">
+  <h4>Sensate Focus: A Step-by-Step Return to Touch</h4>
+  <div class="source">Source: Masters &amp; Johnson / Stanford Couples Counseling</div>
+  <p>Sensate Focus is the gold standard clinical exercise for couples struggling with physical intimacy. It removes performance anxiety by temporarily taking sex off the table and focusing entirely on mindful sensation. This is not foreplay — it is a structured therapeutic exercise.</p>
+</div>
+
+<div class="infographic">
+  <div class="infographic-title">The Sensate Focus Progression</div>
+  <div class="sf-steps">
+    <div class="sf-step">
+      <div class="sf-num s1">1</div>
+      <div class="sf-text"><strong>Non-Genital Touching (4-6 sessions over 2 weeks).</strong> Take turns (15 min each) touching each other's bodies, strictly avoiding genitals and breasts. Focus on noticing texture, temperature, and pressure. Intercourse is prohibited. The receiver simply notices sensation without directing.</div>
+    </div>
+    <div class="sf-arrow">&#8595;</div>
+    <div class="sf-step">
+      <div class="sf-num s2">2</div>
+      <div class="sf-text"><strong>Genital and Breast Touching.</strong> Introduce touch to erogenous zones, but maintain focus on sensation, not arousal. The receiving partner places their hand over the touching partner's hand to guide pressure, speed, and location. No intercourse.</div>
+    </div>
+    <div class="sf-arrow">&#8595;</div>
+    <div class="sf-step">
+      <div class="sf-num s3">3</div>
+      <div class="sf-text"><strong>Add Lubrication.</strong> Introduce lubrication to change the sensory experience. Continue the hand-guiding communication. The goal remains sensation and discovery, not orgasm.</div>
+    </div>
+    <div class="sf-arrow">&#8595;</div>
+    <div class="sf-step">
+      <div class="sf-num s4">4</div>
+      <div class="sf-text"><strong>Mutual Touching.</strong> Progress to simultaneous touching. Optional oral stimulation, framed as sensation exploration. Communication remains continuous: "I like this" or "Try slower."</div>
+    </div>
+    <div class="sf-arrow">&#8595;</div>
+    <div class="sf-step">
+      <div class="sf-num s5">5</div>
+      <div class="sf-text"><strong>Sensual Intercourse.</strong> Slow penetration with pauses. Emphasis on communication and sensation over orgasm. Both partners share what they learned about each other's preferences throughout the process [19].</div>
+    </div>
+  </div>
+</div>
+
+<div class="key-insight">
+  <strong>The paradox of Sensate Focus:</strong> By removing the pressure to "perform," couples often discover that desire returns naturally. The exercise rewires physical connection to be about intimacy rather than obligation.
+</div>
+
+<!-- Phase 5 Activities -->
+<div class="phase-header">
+  <div class="phase-num">5</div>
+  <div class="phase-info">
+    <h3>Consolidate and Sustain</h3>
+    <div class="weeks">Weeks 9-12</div>
+  </div>
+</div>
+
+<div class="activity-card">
+  <h4>Shared Novel Experiences (Adventure Dates)</h4>
+  <div class="source">Source: Dr. Arthur Aron, Journal of Personality and Social Psychology (2000)</div>
+  <p>Research demonstrates that couples who engage in novel, arousing activities together report significantly higher relationship satisfaction. Novelty triggers the release of dopamine, mimicking the neurochemical state of early romantic love.</p>
+  <div class="step-label">The Rule:</div>
+  <p>Once a month, plan a date that involves an activity neither of you has done before. The activity must require cooperation or shared learning. All discussions of logistics, chores, or children are banned for the duration.</p>
+</div>
+
+<div class="infographic">
+  <div class="infographic-title">Adventure Date Ideas</div>
+  <div class="adventure-grid">
+    <div class="adventure-item"><div class="adv-icon">&#127859;</div>Cooking Class<br>(New Cuisine)</div>
+    <div class="adventure-item"><div class="adv-icon">&#129495;</div>Indoor Rock<br>Climbing</div>
+    <div class="adventure-item"><div class="adv-icon">&#128275;</div>Escape Room<br>Challenge</div>
+    <div class="adventure-item"><div class="adv-icon">&#127926;</div>Dance Class<br>(Salsa, Swing)</div>
+    <div class="adventure-item"><div class="adv-icon">&#127912;</div>Pottery or<br>Art Class</div>
+    <div class="adventure-item"><div class="adv-icon">&#127956;</div>New Hiking<br>Trail</div>
+    <div class="adventure-item"><div class="adv-icon">&#127911;</div>Live Music<br>or Comedy</div>
+    <div class="adventure-item"><div class="adv-icon">&#128747;</div>Weekend<br>Road Trip</div>
+  </div>
+  <div class="pedal-note">Research shows novel shared activities boost satisfaction through felt security and dopamine release [20].</div>
+</div>
+
+<div class="activity-card">
+  <h4>The 20-Second Hug</h4>
+  <div class="source">Source: Neuroendocrine Research</div>
+  <p>A hug that lasts 20 seconds or longer triggers a measurable release of oxytocin and lowers cortisol and blood pressure. It is one of the simplest and most powerful co-regulation tools available.</p>
+  <div class="step-label">Practice:</div>
+  <p>At least once a day, hold each other in a full embrace for a minimum of 20 seconds. Do not pat. Do not rush. Just hold. Breathe together. This is particularly powerful after a stressful day or following a disagreement.</p>
+  <div class="goal-box"><strong>Why it works:</strong> The sustained pressure stimulates pacinian corpuscles (sensory receptors), which activate the vagus nerve and signal the brain to lower heart rate, blood pressure, and stress hormones [13] [16].</div>
+</div>
+
+<!-- SECTION 10: DAILY RITUALS -->
+<h2 class="section-header" id="section10">10. Daily Rituals of Connection</h2>
+
+<p>Rituals of connection are small, predictable moments of intentional togetherness that compound over time. Gottman's research shows that relationship quality is not determined by grand gestures, but by the accumulation of small, daily deposits into the emotional bank account [9]. The following rituals create a daily architecture of connection.</p>
+
+<div class="infographic">
+  <div class="infographic-title">The Daily Connection Architecture</div>
+  <div class="rituals-grid">
+    <div class="ritual-item">
+      <div class="ritual-time">Morning</div>
+      <div class="ritual-name">The Mindful Goodbye</div>
+      <p>Before parting, learn one thing about your partner's day ahead. Share a 6-second kiss. Say something affirming: "I'm proud of you" or "Good luck today."</p>
+    </div>
+    <div class="ritual-item">
+      <div class="ritual-time">Midday</div>
+      <div class="ritual-name">The Check-In Text</div>
+      <p>Send one text that is not about logistics. Ask how they're feeling, share something that reminded you of them, or send a specific appreciation.</p>
+    </div>
+    <div class="ritual-item">
+      <div class="ritual-time">Evening</div>
+      <div class="ritual-name">The Reunion Ritual</div>
+      <p>When you reunite, stop what you're doing. Make eye contact. Hug for 20 seconds. Ask: "What was the best and hardest part of your day?"</p>
+    </div>
+    <div class="ritual-item">
+      <div class="ritual-time">Dinner</div>
+      <div class="ritual-name">The Stress-Reducing Conversation</div>
+      <p>20 minutes of empathetic listening about external stressors. No advice. No fixing. Just: "I hear you. That sounds hard."</p>
+    </div>
+    <div class="ritual-item">
+      <div class="ritual-time">Before Bed</div>
+      <div class="ritual-name">The Appreciation Exchange</div>
+      <p>Share three specific appreciations. Touch while you talk — hold hands, sit close. End with: "What do you need from me tomorrow?"</p>
+    </div>
+    <div class="ritual-item">
+      <div class="ritual-time">Weekly</div>
+      <div class="ritual-name">State of the Union</div>
+      <p>One hour. Five appreciations each. What went right. One issue to process. One request for the coming week. No phones.</p>
+    </div>
+  </div>
+</div>
+
+<blockquote>
+  "Small things often. That's the motto. It's not about the grand romantic gestures. It's about the small moments of turning toward your partner every day."
+  <cite>— Dr. John Gottman [7]</cite>
+</blockquote>
+
+<p>The cumulative effect of these rituals is significant. Each one is a "bid for connection" that, when met with a "turning toward" response, deposits positive capital into the emotional bank account. Over weeks and months, this transforms the relationship climate from one of scarcity and defensiveness to one of abundance and security — the exact conditions under which both emotional and physical intimacy thrive.</p>
+
+<!-- SECTION 11: GOTTMAN 8 DATES -->
+<h2 class="section-header" id="section11">11. The Gottman 8 Dates</h2>
+
+<p>Dr. John and Julie Gottman developed the "Eight Dates" framework as a structured way for couples to have the essential conversations that build a shared life. Each date focuses on a specific topic, with guided questions to facilitate deep dialogue. These can be done at home or out — the key is dedicated, distraction-free time together [7].</p>
+
+<div class="infographic">
+  <div class="infographic-title">The 8 Essential Conversations</div>
+  <div class="dates-grid">
+    <div class="date-item">
+      <div class="date-num">1</div>
+      <div class="date-topic">Trust &amp;<br>Commitment</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">2</div>
+      <div class="date-topic">Addressing<br>Conflict</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">3</div>
+      <div class="date-topic">Sex &amp;<br>Intimacy</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">4</div>
+      <div class="date-topic">Work &amp;<br>Money</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">5</div>
+      <div class="date-topic">Family &amp;<br>In-Laws</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">6</div>
+      <div class="date-topic">Fun &amp;<br>Adventure</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">7</div>
+      <div class="date-topic">Growth &amp;<br>Spirituality</div>
+    </div>
+    <div class="date-item">
+      <div class="date-num">8</div>
+      <div class="date-topic">Dreams &amp;<br>Aspirations</div>
+    </div>
+  </div>
+</div>
+
+<p><strong>How to use this:</strong> Schedule one date every one to two weeks, working through all eight topics over two to four months. For each date, prepare by reviewing the suggested questions (available in the book <em>Eight Dates</em> by John and Julie Gottman). The rules are simple: listen without judgment, share honestly, and remember that the goal is understanding — not agreement.</p>
+
+<p>Date 3 (Sex and Intimacy) is particularly relevant to breaking the pursuit-withdrawal cycle. The guided questions help couples discuss their sexual histories, current needs, and fantasies in a structured, non-threatening format. Many couples report that this single conversation — held outside the bedroom, without pressure — unlocks years of unspoken assumptions and unmet needs.</p>
+
+<!-- SECTION 12: DISCUSSION PROMPTS -->
+<h2 class="section-header" id="section12">12. Discussion Prompts for Couples</h2>
+
+<p>The following prompts are designed to facilitate an open, non-blaming conversation. Choose a calm moment, free from distractions. The goal is understanding, not problem-solving. Listen to understand, not to respond.</p>
+
+<div class="prompt-box">
+  <h4>Opening the Conversation</h4>
+  <ol>
+    <li>"I've been reading about something called the pursuit-withdrawal cycle. I think we might be caught in a version of it. Can I share what I learned?"</li>
+    <li>"I want you to know that I don't think this is your fault or my fault. I think we've gotten stuck in a pattern, and I want us to work on it together."</li>
+    <li>"When I feel [rejected / disconnected / alone], my instinct is to [withdraw / push harder]. I think that makes things worse for you. What happens for you when I do that?"</li>
+  </ol>
+</div>
+
+<div class="prompt-box">
+  <h4>Understanding Each Other's Needs</h4>
+  <ol>
+    <li>"What makes you feel most loved and connected to me? What does that look like day to day?"</li>
+    <li>"When you think about physical intimacy, what conditions need to be in place for you to feel open to it?"</li>
+    <li>"What are the biggest 'brakes' on your desire right now — stress, tiredness, feeling disconnected, something else?"</li>
+    <li>"When I reach out to you and you pull back, what's happening inside you in that moment?"</li>
+  </ol>
+</div>
+
+<div class="prompt-box">
+  <h4>Building Forward Together</h4>
+  <ol>
+    <li>"What's one thing I could do this week that would make you feel more emotionally connected to me?"</li>
+    <li>"How can we create more moments of nonsexual affection — touch that isn't about sex, just about closeness?"</li>
+    <li>"Would you be open to trying a weekly check-in where we talk about how we're doing as a couple?"</li>
+    <li>"I'd like us to read [Hold Me Tight / Seven Principles] together. Would you be open to that?"</li>
+  </ol>
+</div>
+
+<!-- SECTION 13: RECOMMENDED READING -->
+<h2 class="section-header" id="section13">13. Recommended Reading and Resources</h2>
+
+<table>
+  <thead>
+    <tr><th>Resource</th><th>Author</th><th>Focus Area</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><em>Hold Me Tight: Seven Conversations for a Lifetime of Love</em></td><td>Dr. Sue Johnson</td><td>Attachment, EFT, emotional bonding</td></tr>
+    <tr><td><em>The Seven Principles for Making Marriage Work</em></td><td>Dr. John Gottman</td><td>Research-based relationship strategies</td></tr>
+    <tr><td><em>Come As You Are</em></td><td>Dr. Emily Nagoski</td><td>Desire types, dual control model, female sexuality</td></tr>
+    <tr><td><em>Come Together</em></td><td>Dr. Emily Nagoski</td><td>Creating lasting sexual connection in long-term relationships</td></tr>
+    <tr><td><em>Wanting Sex Again</em></td><td>Laurie Watson, LMFT</td><td>Rediscovering desire in sexless marriages</td></tr>
+    <tr><td><em>The Five Love Languages</em></td><td>Dr. Gary Chapman</td><td>Understanding how partners give and receive love</td></tr>
+    <tr><td><em>Wired for Love</em></td><td>Dr. Stan Tatkin</td><td>Neuroscience of attachment in couples</td></tr>
+    <tr><td><em>Eight Dates: Essential Conversations for a Lifetime of Love</em></td><td>Drs. John &amp; Julie Gottman</td><td>Structured date nights with guided conversation topics</td></tr>
+    <tr><td><em>Mating in Captivity</em></td><td>Esther Perel</td><td>Desire, eroticism, and maintaining passion in long-term relationships</td></tr>
+    <tr><td>Gottman Relationship Adviser (online tool)</td><td>Gottman Institute</td><td>Self-guided relationship assessment and exercises</td></tr>
+    <tr><td>36 Questions for Increasing Closeness (free)</td><td>Greater Good Science Center, UC Berkeley</td><td>Structured vulnerability exercise for deepening connection</td></tr>
+  </tbody>
+</table>
+
+<!-- REFERENCES -->
+<div class="references" id="references">
+  <h2>References</h2>
+  <div class="ref-list">
+    <p>[1] Johnson, S. (2008). <em>Hold Me Tight: Seven Conversations for a Lifetime of Love</em>. Little, Brown Spark.</p>
+    <p>[2] Gaspard, T. (2020). The Pursuer-Distancer Dynamic. <em>The Gottman Institute Blog</em>. Retrieved from <a href="https://www.gottman.com/blog/the-pursuer-distancer-dynamic/">https://www.gottman.com/blog/the-pursuer-distancer-dynamic/</a></p>
+    <p>[3] Watson, L.J. (2012). <em>Wanting Sex Again: How to Rediscover Your Desire and Heal a Sexless Marriage</em>. Berkley Books.</p>
+    <p>[4] Mentor Research Institute. (2025). Biological Feedback Loops and Relationship Breakdown: Psycho-Neuro-Endocrine Dynamics that Escalate, Sustain, Block Repair, and Repair. Retrieved from <a href="https://www.mentorresearch.org/biological-feedback-loops-in-intimate-relationships-understanding-hormonal-dynamics-in-conflict-and-connection">https://www.mentorresearch.org/</a></p>
+    <p>[5] Nagoski, E. (2015). <em>Come As You Are: The Surprising New Science That Will Transform Your Sex Life</em>. Simon & Schuster.</p>
+    <p>[6] Rullo, J. (2025). The Perpetual Problem of Mismatched Sex Drives. <em>The Gottman Institute Blog</em>. Retrieved from <a href="https://www.gottman.com/blog/the-perpetual-problem-of-mismatched-sex-drives/">https://www.gottman.com/blog/the-perpetual-problem-of-mismatched-sex-drives/</a></p>
+    <p>[7] Gottman, J.M. & Silver, N. (2015). <em>The Seven Principles for Making Marriage Work</em> (Revised ed.). Harmony Books.</p>
+    <p>[8] Gottman Institute. (2019). Want to Improve Your Relationship? Start Paying More Attention to Bids. Retrieved from <a href="https://www.gottman.com/blog/want-to-improve-your-relationship-start-paying-more-attention-to-bids/">https://www.gottman.com/blog/want-to-improve-your-relationship-start-paying-more-attention-to-bids/</a></p>
+    <p>[9] Gottman Institute. (n.d.). Invest in Your Relationship: The Emotional Bank Account. Retrieved from <a href="https://www.gottman.com/blog/invest-relationship-emotional-bank-account/">https://www.gottman.com/blog/invest-relationship-emotional-bank-account/</a></p>
+    <p>[10] Zamudio, N. (2025). 8 Gottman Method Strategies for Enhancing Sexual Intimacy in Long-Term Relationships. <em>Ascension Counseling</em>. Retrieved from <a href="https://ascensioncounseling.com/8-gottman-method-strategies-for-enhancing-sexual-intimacy-in-long-term-relationships">https://ascensioncounseling.com/</a></p>
+    <p>[11] Sacred Ground Psychotherapy. (2025). EFT for Sexual Challenges: Breaking the Cycle of Disconnection. Retrieved from <a href="https://www.sgpsych.com/blog/eft-for-sexual-challenges-breaking-the-cycle-of-disconnection">https://www.sgpsych.com/blog/eft-for-sexual-challenges</a></p>
+    <p>[12] Davoodvandi, M. et al. (2018). Examining the Effectiveness of Gottman Couple Therapy on Improving Couples' Intimacy and Adjustment. <em>Iranian Journal of Psychiatry</em>, 13(2), 135-141. PMC6037577.</p>
+    <p>[13] Schneiderman, I. et al. (2012). Oxytocin during the initial stages of romantic attachment. <em>Psychoneuroendocrinology</em>, 37(8), 1277-1285. PMC3936960.</p>
+    <p>[14] Kiecolt-Glaser, J.K. et al. (2003). Love, marriage, and divorce: Newlyweds' stress hormones foreshadow relationship changes. <em>Journal of Consulting and Clinical Psychology</em>, 71(1), 176-188.</p>
+    <p>[15] Chapman, G. (1992). <em>The Five Love Languages: How to Express Heartfelt Commitment to Your Mate</em>. Northfield Publishing.</p>
+    <p>[16] Colletta, G. (2024). Co-regulation: 6 Somatic Body Based Practices for Intimacy &amp; Connection. Retrieved from <a href="https://gabycolletta.com/wellness-articles/co-regulation-7-body-based-somatic-practices-for-intimacy-amp-connection">https://gabycolletta.com/</a></p>
+    <p>[17] Aron, A., Melinat, E., Aron, E.N., Vallone, R.D., &amp; Bator, R.J. (1997). The Experimental Generation of Interpersonal Closeness. <em>Personality and Social Psychology Bulletin</em>, 23(4), 363-377. Full question set available at <a href="https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness">Greater Good Science Center, UC Berkeley</a>.</p>
+    <p>[18] Panganiban, K. (2021). How to Have a State of the Union Meeting. <em>The Gottman Institute Blog</em>. Retrieved from <a href="https://www.gottman.com/blog/how-to-have-a-state-of-the-union-meeting/">https://www.gottman.com/blog/how-to-have-a-state-of-the-union-meeting/</a></p>
+    <p>[19] Myers, R. (2025). Sensate Focus: 7 Steps for Reviving Intimacy. <em>Stanford Couples Counseling</em>. Retrieved from <a href="https://www.stanfordcouplescounseling.com/sensate-focus-how-to-restart-intimacy/">https://www.stanfordcouplescounseling.com/</a></p>
+    <p>[20] Aron, A., Norman, C.C., Aron, E.N., McKenna, C., &amp; Heyman, R.E. (2000). Couples' Shared Participation in Novel and Arousing Activities and Experienced Relationship Quality. <em>Journal of Personality and Social Psychology</em>, 78(2), 273-284.</p>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
